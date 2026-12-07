@@ -1,4 +1,4 @@
-name = "ig-comment-dm"
+name = "otorite-yorum-asistani"
 main = "src/index.ts"
 compatibility_date = "2026-08-14"
 # Do not enable nodejs_compat. Web Crypto (crypto.subtle) only.
