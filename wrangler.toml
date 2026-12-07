@@ -1,6 +1,8 @@
 name = "otorite-yorum-asistani"
 main = "src/index.ts"
 compatibility_date = "2026-08-14"
+workers_dev = true
+preview_urls = false
 # Do not enable nodejs_compat. Web Crypto (crypto.subtle) only.
 # Do not set [limits] cpu_ms — that is paid Workers only and deploy fails on Free.
 
@@ -23,6 +25,7 @@ migrations_dir = "migrations"
 crons = ["0 3 * * *", "* * * * *"]
 
 [vars]
+PUBLIC_BASE_URL = "https://otorite-yorum-asistani.muhammedemecen6.workers.dev"
 # Meta Unified login (Meta apps created since late Oct 2026) is switched on by
 # the META_LOGIN_CONFIG_ID secret, not a var here, so each deployment keeps its
 # own: `npx wrangler secret put META_LOGIN_CONFIG_ID` (npm run setup asks for it).
